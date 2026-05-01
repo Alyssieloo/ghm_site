@@ -1,0 +1,175 @@
+/* ----------------------------------------------------------------
+	Custom CSS
+
+	Add all your Custom Styled CSS here for New Styles or
+	Overwriting Default Theme Styles for Better Handling Updates
+-----------------------------------------------------------------*/
+
+.green-row {
+	background-color: #344013;
+	padding: 60px
+}
+
+
+.beige-row {
+	background-color: rgba(233, 218, 193, 1);
+	padding: 100px
+}
+
+.bg-color {
+	background-color: rgba(79, 109, 68, 1);
+}
+
+
+
+
+.footer-row {
+	padding: 80px, 80px, 80px, 80px
+}
+
+
+.h1 {
+	font-family: Lexend;
+	color: #fafaf8;
+	font-size: 2.986rem
+}
+
+.h2 {
+	font-family: Lexend;
+	color: #344013;
+	font-size: 2.488rem
+}
+
+.h2w {
+	font-family: Lexend;
+	color: white;
+	font-size: 2.488rem
+}
+
+.h3 {
+	font-family: Lexend;
+	color: #344013;
+	font-size: 2.073rem
+}
+
+.h3w {
+	font-family: Lexend;
+	color: white;
+	font-size: 2.073rem
+}
+
+
+
+.text-larger {
+	font-size: 1rem;
+	color: white !important;
+}
+
+
+#footer {
+	background-color: #304109 !important;
+}
+
+@media screen and (max-width: 768px) {
+	.row {
+		padding: 75px;
+	}
+}
+
+
+.padding {
+	padding: 20px;
+}
+
+.i-2 {
+	font-size: 15px;
+}
+
+.h1 {
+	font-family: Var(--cnvs-primary-font);
+	color: white;
+	font-size: 2.488rem
+}
+
+.h1d {
+	font-family: Var(--cnvs-primary-font);
+	color: #344013;
+	font-size: 2.488rem
+}
+
+.page-title-content h1,
+.page-title-content .h1 {
+	color: white;
+}
+
+.h2 {
+	font-family: Var;
+	color: #344013;
+	font-size: 2.488rem
+}
+
+.h2w {
+	font-family: Var;
+	color: white;
+	font-size: 2.488rem
+}
+
+.h3 {
+	font-family: Lexend;
+	color: #344013;
+	font-size: 1.728rem
+}
+
+.p {
+	font-size: 1rem;
+	color: #344013
+}
+
+.pw {
+	font-size: 1rem;
+	color: white
+}
+
+@media screen and (max-width: 768px) {
+
+	.h1 {
+		font-family: Var;
+		color: white;
+		font-size: 2.074rem
+	}
+
+	.h2 {
+		font-family: Var;
+		color: #344013;
+		font-size: 2.073rem
+	}
+
+	.h2w {
+		font-family: Var;
+		color: white;
+		font-size: 2.073rem
+	}
+
+	.h3 {
+		font-family: Lexend;
+		color: #344013;
+		font-size: 1.44rem
+	}
+
+	.p {
+		font-size: 0.833rem;
+		color: #344013
+	}
+
+	.pw {
+		font-size: 0.833rem;
+		color: white
+	}
+
+	.row-pad {
+		padding-top: 60px;
+		padding-bottom: 60px;
+		padding-left: 20px;
+		padding-right: 20px
+	}
+}
